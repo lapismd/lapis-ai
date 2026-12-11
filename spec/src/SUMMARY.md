@@ -87,3 +87,4 @@
 - [Dependency contract policy](history/2026-12-11-dependency-contract-policy.md)
 
 - [Historical bootstrap fixture](history/2026-12-11-bootstrap-fixture.md)
+- [Bootstrap final validation](history/2026-12-11-bootstrap-final-validation.md)
