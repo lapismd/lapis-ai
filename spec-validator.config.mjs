@@ -45,6 +45,7 @@ const config = defineConfig(tableRequirements(), {
     },
     book: true,
     specFirst: {
+      dependencyUpdates: true,
       mode: "mapped",
       canonicalPattern: "^spec/src/current/(?:contracts/.+|governance)\\.md$",
       ignore: [

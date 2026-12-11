@@ -83,3 +83,5 @@
 - [Immutable committed intake range](history/2026-11-18-clean-git-intake-range.md)
 
 - [Consumed maintenance notes](history/2026-11-18-consumed-maintenance-notes.md)
+
+- [Dependency contract policy](history/2026-12-11-dependency-contract-policy.md)
