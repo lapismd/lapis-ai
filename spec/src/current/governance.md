@@ -1,5 +1,11 @@
 # Governance
 
+Existing dependency version updates and lockfile refreshes MAY omit canonical
+edits for every author on PRs and main. Complete before/after content determines
+the exemption; implementation, scripts, identities and dependency scope changes
+retain mapped requirements. Functional, audit, packaging and release gates remain
+required. Manifests and lockfiles own current versions.
+
 ACP protocol fixtures must retain exact control argv, child identity, isolated
 roots, startup cancellation and supervised drain assertions. Their declared
 interpreter reads the owned entrypoint as data, avoiding an unintended mutable
@@ -219,23 +225,8 @@ ordinary later update requires its existing immutable opt-in and factual slots.
 
 <!-- dependency-intake:validator-development:start -->
 
-```json
-{
-  "schemaVersion": 1,
-  "kind": "development-dependency-intake",
-  "dependency": "@lapismd/spec-validator",
-  "version": "0.2.1",
-  "peer": null,
-  "integrity": "sha512-aHLByppZkay1axSm8KvCwOJz0si8aDyZBXDGWW+d2VQw+66f1KLimw2rEMjYIpLdoSG9+yN5Kd1MKlAJw7xUVw==",
-  "importers": {
-    ".": {
-      "specifier": "0.2.1",
-      "version": "0.2.1"
-    }
-  },
-  "policySha256": "3aa73330b177ffb38c07e8096b526ff9ba66b32a973a36d0339f16c0e09ccb72"
-}
-```
+Dependency versions and integrity are verified from manifests and lockfiles.
+Routine version updates do not require changes to this specification contract.
 
 <!-- dependency-intake:validator-development:end -->
 
