@@ -8,15 +8,12 @@ const read = (p) =>
 const metadataBytes = read(".github/dependency-automation/bootstrap.json");
 const metadata = JSON.parse(metadataBytes);
 const policyBytes = read(".github/dependency-automation/canonical-intake.json");
-const { before } = JSON.parse(
+const { before, after: files } = JSON.parse(
   gunzipSync(
     readFileSync(
       new URL("../fixtures/initial-validator-inputs.json.gz", import.meta.url),
     ),
   ),
-);
-const files = Object.fromEntries(
-  Object.keys(metadata.inputs).map((p) => [p, read(p)]),
 );
 const input = () => ({
   sourceSha: metadata.baselineSource,
@@ -93,4 +90,16 @@ test("ordinary future source requires its exact policy and both prior slots", ()
       }),
     /missing prior chapter/,
   );
+});
+
+test("a later SDK version never rebinds the reviewed bootstrap fixture", () => {
+  const d = input();
+  const manifest = JSON.parse(d.files["package.json"]);
+  manifest.devDependencies["@lapismd/spec-validator"] = "0.2.2";
+  d.files["package.json"] = JSON.stringify(manifest);
+  assert.throws(
+    () => initialIntake(d),
+    /initial source bytes changed: package.json/,
+  );
+  assert.equal(initialIntake(input()), true);
 });

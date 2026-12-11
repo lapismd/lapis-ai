@@ -238,3 +238,7 @@ this does not qualify actual model/platform behavior or change release gates.
 LAI-GOV-103/104 canonical-intake evidence distinguishes committed Git transport
 from JJ working-change tests. The selected parent owns both previous bytes and
 changed-file scope; default working-tree diffs cannot substitute for this range.
+
+Historical intake tests MUST use immutable reviewed before/after fixtures;
+later live SDK versions MUST NOT rebind bootstrap hashes. Altered inputs and
+foreign ancestry retain fail-closed admission under LAI-GOV-100.
