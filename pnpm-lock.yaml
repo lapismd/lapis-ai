@@ -5,7 +5,7 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  "@lapismd/spec-validator": 0.2.1
+  "@lapismd/spec-validator": 0.2.2
 
 importers:
   .:
@@ -20,8 +20,8 @@ importers:
         specifier: ^2.2.5
         version: 2.2.5
       "@lapismd/spec-validator":
-        specifier: 0.2.1
-        version: 0.2.1
+        specifier: 0.2.2
+        version: 0.2.2
       "@tauri-apps/api":
         specifier: ~2.12.4
         version: 2.12.4
@@ -176,10 +176,10 @@ packages:
       "@types/node":
         optional: true
 
-  "@lapismd/spec-validator@0.2.1":
+  "@lapismd/spec-validator@0.2.2":
     resolution:
       {
-        integrity: sha512-aHLByppZkay1axSm8KvCwOJz0si8aDyZBXDGWW+d2VQw+66f1KLimw2rEMjYIpLdoSG9+yN5Kd1MKlAJw7xUVw==,
+        integrity: sha512-j0GAMNwIFsVbcgL3rIqQC/dfr1Lhn90gFmJKbVlWreDKeBoT8UyllPk9eq7ELRWDfDBOiGxytY7XlvAPR5PTVg==,
       }
     engines: { node: ">=22" }
     hasBin: true
@@ -917,7 +917,7 @@ snapshots:
       chardet: 2.2.0
       iconv-lite: 0.7.3
 
-  "@lapismd/spec-validator@0.2.1":
+  "@lapismd/spec-validator@0.2.2":
     dependencies:
       jiti: 2.7.0
       typescript: 5.9.3
